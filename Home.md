@@ -1,7 +1,7 @@
 Welcome to the nettsidetest wiki!
 
 # Mange lenker
-[Issue](Iissue)
+[Issue](Issue)
 		   
 - https://github.com/microsoft/terminal/blob/main/doc/terminal-v2-roadmap.md?plain=1
 - https://docs.github.com/en/repositories/working-with-files/using-files/navigating-code-on-github
