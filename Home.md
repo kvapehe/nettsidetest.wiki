@@ -22,7 +22,18 @@ ProTip! Add .patch or .diff to the end of URLs for Git’s plaintext views.
         >     is:pr is:open updated:>2023-05-15  
 ProTip! no:milestone will show everything without a milestone.   
 ProTip! Updated in the last three days: updated:>2023-05-15.  
-  
+
+CodeQL supports both compiled and interpreted languages, and can find vulnerabilities and errors in code that's written in the supported languages.</p>
+<!-- If you update the list of supported languages for CodeQL, update docs-internal/content/get-started/learning-about-github/github-language-support.md to reflect the changes. -->
+
+    C/C++
+    C#
+    Go
+    Java/Kotlin
+    JavaScript/TypeScript
+    Python
+    Ruby
+
 
 1. https://icu.unicode.org/
 1. https://github.dev/kvapehe/kvastjerne/blob/main/scripts/batch01
@@ -172,21 +183,15 @@ Merging via command line
 
 If you do not want to use the merge button or an automatic merge cannot be performed, you can perform a manual merge on the command line. However, the following steps are not applicable if the base branch is protected.
 
-Step 1: Clone the repository or update your local repository with the latest changes.
+1. Step 1: Clone the repository or update your local repository with the latest changes.
+    * git pull origin nettside
 
-git pull origin nettside
-
-Step 2: Switch to the base branch of the pull request.
-
-git checkout nettside
-
-Step 3: Merge the head branch into the base branch.
-
-git merge main
-
-Step 4: Push the changes.
-
-git push -u origin nettside
+1. Step 2: Switch to the base branch of the pull request.
+    * git checkout nettside
+1. Step 3: Merge the head branch into the base branch.
+    * git merge main
+1. Step 4: Push the changes.
+    * git push -u origin nettside
 
 
 
