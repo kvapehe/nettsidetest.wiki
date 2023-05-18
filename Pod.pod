@@ -1,0 +1,8 @@
+=head1 P
+L<Minside|Minside>
+=head2 P
+=head3 P
+L<Pod|Pod>
+B<B>
+I<I>
+C<code>
