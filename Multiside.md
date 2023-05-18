@@ -2,5 +2,6 @@ Multiside
 
 Lenker til
 
-[Ascidoc](Ascidoc)
+[Ascidoc](Ascidoc)  
+[Creole](Creole)  
 
