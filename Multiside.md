@@ -7,3 +7,4 @@ Lenker til
 [MediaWiki](MediaWiki)  
 [Orgmode](Orgmode)  
 [Pod](Pod)  
+[Textile](Textile)  
