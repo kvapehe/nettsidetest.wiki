@@ -1,9 +1,11 @@
 Creole
-[[Creole|Cr]]
+[[Creole|Creole]]  
 
-[[Creole|Creole2]]
-[[Creole|Creole1]]
-[[Cr|C]]
+[[Creole|Creole]]  
+
+[[Creole|Creole]]  
+
+[[Cr|Creole]]  
 
 {{C|C}}
 
