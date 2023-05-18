@@ -1,8 +1,16 @@
 =head1 P
-L<Minside|Minside>
+
+L<Minside|https://github.com/kvapehe/nettsidetest/wiki/Multiside>
+
 =head2 P
+
 =head3 P
-L<Pod|Pod>
+
+L<Pod|https://github.com/kvapehe/nettsidetest/wiki/Pod>
+
 B<B>
+
 I<I>
+
 C<code>
+
