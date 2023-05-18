@@ -1,0 +1,103 @@
+reStructuredText
+
+https://www.writethedocs.org/guide/writing/reStructuredText/
+
+https://peps.python.org/pep-0287/
+https://www.writethedocs.org/guide/writing/markdown/
+http://ericholscher.com/blog/2016/mar/15/dont-use-markdown-for-technical-docs/
+https://github.com/ralsina/rst-cheatsheet
+
+Inline markup for font styles is similar to MarkDown:
+
+    Use one asterisk (*text*) for italics
+    Use two asterisks (**text**) for bolding
+    Use two backticks (``text``) for code samples.
+    Links to external sites contain the link text and a bracketed URL in backticks, followed by an underscore: `Link to Write the Docs <https://www.writethedocs.org/>`_.
+
+===============
+Chapter 1
+===============
+
+Section 1.1
+------------------
+
+1. Use this format the numbers in your list like 1., 2., etc.
+
+A. To make items in your list go like A., B., etc. Both uppercase and lowercase letters are acceptable.
+
+I. Roman numerals are also acceptable, uppercase or lowercase.
+
+(1) Numbers in brackets are acceptable.
+
+1) So are numbers followed by a bracket.
+
+* Bullet point
+
+  - nested bullet point
+
+    + even more nested bullet point
+
+This is the paragraph preceding the code sample::
+
+  #some sample code
+
+
+Abstract
+
+    This PEP proposes adding frungible doodads [1] to the core.
+    It extends PEP 9876 [2] via the BCA [3] mechanism.
+
+...
+
+References and Footnotes
+
+    [1] http://www.example.org/
+
+    [2] PEP 9876, Let's Hope We Never Get Here
+        http://peps.python.org/pep-9876/
+
+    [3] "Bogus Complexity Addition"
+
+class Keeper(Storer):
+
+    """
+    Keep data fresher longer.
+
+    Extend `Storer`.  Class attribute `instances` keeps track
+    of the number of `Keeper` objects instantiated.
+    """
+
+    instances = 0
+    """How many `Keeper` objects are there?"""
+
+    def __init__(self):
+        """
+        Extend `Storer.__init__()` to keep track of
+        instances.  Keep count in `self.instances` and data
+        in `self.data`.
+        """
+        Storer.__init__(self)
+        self.instances += 1
+
+        self.data = []
+        """Store data in a list, most recent last."""
+
+    def storedata(self, data):
+        """
+        Extend `Storer.storedata()`; append new `data` to a
+        list (in `self.data`).
+        """
+        self.data = data
+
+This is a Section Title
+=======================
+
+This is a Subsection Title
+--------------------------
+
+This paragraph is in the subsection.
+
+This is Another Section Title
+=============================
+
+This paragraph is in the second section.
