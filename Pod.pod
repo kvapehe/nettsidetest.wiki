@@ -1,16 +1,14 @@
-=head1 P
+=head1 Pod  
 
-L<Minside|https://github.com/kvapehe/nettsidetest/wiki/Multiside>
+Til L<Minside|https://github.com/kvapehe/nettsidetest/wiki/Multiside>
 
-=head2 P
+=head2 Pod
 
-=head3 P
+=head3 Pod
 
 L<Pod|https://github.com/kvapehe/nettsidetest/wiki/Pod>
 
 B<B>
-
 I<I>
-
 C<code>
 
